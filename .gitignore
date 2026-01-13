@@ -1,1 +1,12 @@
+# Données
 data
+
+# IDE
+.idea/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.gitignore
